@@ -13,7 +13,7 @@ are never committed to this repository.
 - `stable`: customer releases. Stable publication is currently disabled and
   requires an explicit owner decision after partner evaluation.
 
-Fresh installations of Gauge Application `1.1.0-beta.1` enroll in the beta
+Fresh installations of Gauge Application `1.1.1-beta.2` enroll in the beta
 channel. Existing installations are not silently changed.
 
 Validate the repository with `eng/Test-ReleaseRepository.ps1`. The complete
