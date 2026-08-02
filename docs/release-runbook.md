@@ -4,7 +4,7 @@ The source of every release is one clean commit in
 `Inventable/Gauge_Product_Family`. Run from that checkout:
 
 ```powershell
-.\eng\gauge.ps1 package -Version 2026.8.0-beta.1
+.\eng\gauge.ps1 package -Version 2026.8.2-beta.1
 ```
 
 The command runs the pinned doctor and test gates, compiles the PIC Offset
