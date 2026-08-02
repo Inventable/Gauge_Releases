@@ -1,0 +1,90 @@
+{
+    "schemaVersion":  2,
+    "channel":  "beta",
+    "suiteVersion":  "2026.8.0-beta.1",
+    "generatedUtc":  "2026-08-02T14:39:35.8131139+00:00",
+    "source":  {
+                   "repository":  "Inventable/Gauge_Product_Family",
+                   "commit":  "3af44f515a92aa46b68329acf3c1c633330a1a6b",
+                   "dirty":  false
+               },
+    "applications":  [
+                         {
+                             "platform":  "windows-x64-installer",
+                             "version":  "1.1.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Gauge-Application_1.1.0-beta.1_win-x64_Setup.exe",
+                             "sha256":  "91E6E62BE22A17E61E7B6A6B9D705EA831B8F9BD90C1FF7BD4AD7A02F62CD33F",
+                             "releaseNotes":  "Fresh installs enroll in the Engineering beta firmware channel."
+                         },
+                         {
+                             "platform":  "windows-x64-portable",
+                             "version":  "1.1.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Gauge-Application_1.1.0-beta.1_win-x64.zip",
+                             "sha256":  "B4B2589F49C217907659F106FE0C48F26B4A24E285E73EC7406D78477B2C48ED",
+                             "releaseNotes":  "Internal portable bring-up package."
+                         }
+                     ],
+    "firmware":  [
+                     {
+                         "deviceType":  100160,
+                         "supportedPcbs":  [
+                                               100161,
+                                               100184,
+                                               100228
+                                           ],
+                         "version":  "3.1",
+                         "imageType":  "offset-production",
+                         "processor":  "PIC18F26K80",
+                         "minimumBootloader":  "1.2",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Memory-Gauge_V3.1_O.hex",
+                         "sha256":  "7FE25897C391B00C1F7B20E0F65736F6BD8B89D66ADB91947A3C59F3D0392199",
+                         "releaseNotes":  "Engineering beta of the Memory Gauge V3.1 baseline."
+                     },
+                     {
+                         "deviceType":  100196,
+                         "supportedPcbs":  [
+                                               100161,
+                                               100184,
+                                               100228
+                                           ],
+                         "version":  "3.1",
+                         "imageType":  "offset-production",
+                         "processor":  "PIC18F26K80",
+                         "minimumBootloader":  "1.2",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Memory-Gauge_V3.1_O.hex",
+                         "sha256":  "7FE25897C391B00C1F7B20E0F65736F6BD8B89D66ADB91947A3C59F3D0392199",
+                         "releaseNotes":  "Engineering beta of the Memory Gauge V3.1 baseline."
+                     },
+                     {
+                         "deviceType":  100230,
+                         "supportedPcbs":  [
+                                               100161,
+                                               100184,
+                                               100228
+                                           ],
+                         "version":  "3.1",
+                         "imageType":  "offset-production",
+                         "processor":  "PIC18F26K80",
+                         "minimumBootloader":  "1.2",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Memory-Gauge_V3.1_O.hex",
+                         "sha256":  "7FE25897C391B00C1F7B20E0F65736F6BD8B89D66ADB91947A3C59F3D0392199",
+                         "releaseNotes":  "Engineering beta of the Memory Gauge V3.1 baseline."
+                     }
+                 ],
+    "additionalAssets":  [
+                             {
+                                 "audience":  "internal",
+                                 "imageType":  "combined-production",
+                                 "version":  "3.1",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Memory-Gauge_V3.1_C.hex",
+                                 "sha256":  "6921C146C2E5F9A1D596FD5723AB63777B2AA357124112BC905A2A5AB4AC0123"
+                             },
+                             {
+                                 "audience":  "engineering",
+                                 "kind":  "build-manifest",
+                                 "version":  "2026.8.0-beta.1",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.0-beta.1/Gauge-Product-Family_2026.8.0-beta.1_build-manifest.json",
+                                 "sha256":  "FB9B72884A48084C92887567D5DCAC36F812542C28961D471007FE740E3C78A8"
+                             }
+                         ]
+}
