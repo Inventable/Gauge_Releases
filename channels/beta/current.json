@@ -1,26 +1,26 @@
 {
     "schemaVersion":  2,
     "channel":  "beta",
-    "suiteVersion":  "2026.8.2-beta.1",
-    "generatedUtc":  "2026-08-02T20:51:58.7624028+00:00",
+    "suiteVersion":  "2026.8.2-beta.2",
+    "generatedUtc":  "2026-08-03T07:23:26.6955304+00:00",
     "source":  {
                    "repository":  "Inventable/Gauge_Product_Family",
-                   "commit":  "f16e156e0630ff8bac292fa493e43a46b4d27d50",
+                   "commit":  "3ce1d6d6a90c81ed07b7a4ee5d4db457dac01845",
                    "dirty":  false
                },
     "applications":  [
                          {
                              "platform":  "windows-x64-installer",
-                             "version":  "1.1.1-beta.2",
-                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Gauge-Application_1.1.1-beta.2_win-x64_Setup.exe",
-                             "sha256":  "DF01D429F168E5E95BAB091FC3F5FA8CEC576D6E2F5AB8A6E5C2B0163BC5ADB9",
+                             "version":  "1.2.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Gauge-Application_1.2.0-beta.1_win-x64_Setup.exe",
+                             "sha256":  "D36E0FB9F6BCF7A60BF12F0E5B82F9485E09D983B92526E745401B10EAD2859F",
                              "releaseNotes":  "Fresh installs enroll in the Engineering beta firmware channel."
                          },
                          {
                              "platform":  "windows-x64-portable",
-                             "version":  "1.1.1-beta.2",
-                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Gauge-Application_1.1.1-beta.2_win-x64.zip",
-                             "sha256":  "0E54219E2A0E1241E95C7216A24AF05DC6F26D2AAB4C821942675A3B3417B05C",
+                             "version":  "1.2.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Gauge-Application_1.2.0-beta.1_win-x64.zip",
+                             "sha256":  "7BD48BBE2F78F7F83B1BA7988881826E6B2EC21871CFCBB2F38C0F0AD969B598",
                              "releaseNotes":  "Internal portable bring-up package."
                          }
                      ],
@@ -36,7 +36,7 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
                      },
@@ -51,7 +51,7 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
                      },
@@ -66,9 +66,22 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
+                     },
+                     {
+                         "deviceType":  100200,
+                         "supportedPcbs":  [
+                                               100198
+                                           ],
+                         "version":  "2.0",
+                         "imageType":  "offset-production",
+                         "processor":  "PIC18F26K80",
+                         "minimumBootloader":  "1.2",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Acoustic-Gauge_V2.0_O.hex",
+                         "sha256":  "39123463D28AD5E98ABBA39D5667EF93CADD2FE4F11E90CC65625FB53BEE4322",
+                         "releaseNotes":  "Engineering Acoustic Raw v1 recorder with 5, 10 and 20 kHz ADC-only or aligned ADC plus receiver capture."
                      }
                  ],
     "additionalAssets":  [
@@ -76,15 +89,29 @@
                                  "audience":  "internal",
                                  "imageType":  "combined-production",
                                  "version":  "3.2",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Memory-Gauge_V3.2_C.hex",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Memory-Gauge_V3.2_C.hex",
                                  "sha256":  "59B54A22A19EB132D14665DA35E227C0BB351B6A272C917399FF598412A3F8B2"
                              },
                              {
                                  "audience":  "engineering",
                                  "kind":  "build-manifest",
-                                 "version":  "2026.8.2-beta.1",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.1/Gauge-Product-Family_2026.8.2-beta.1_build-manifest.json",
-                                 "sha256":  "89EDB6EC97EE1DCA9EDD1B68F06473A5AC15749E2377657F67C4AF42C6F61EEC"
+                                 "version":  "2026.8.2-beta.2",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Gauge-Product-Family_2026.8.2-beta.2_build-manifest.json",
+                                 "sha256":  "AA54CDBC8AB2411D5ECE5639E853C2C1C0A91FD1458D93E7B4D7B1E29F245E8E"
+                             },
+                             {
+                                 "audience":  "internal",
+                                 "imageType":  "acoustic-combined-production",
+                                 "version":  "2.0",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Acoustic-Gauge_V2.0_C.hex",
+                                 "sha256":  "BE450F41D0DD9A6556F54D55973918E3EFF11551D0124676AF0C54C1EE9176CE"
+                             },
+                             {
+                                 "audience":  "engineering",
+                                 "kind":  "acoustic-build-manifest",
+                                 "version":  "2026.8.2-beta.2",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.2-beta.2/Acoustic-Gauge_2026.8.2-beta.2_build-manifest.json",
+                                 "sha256":  "9B0151B6DEC725CB801382BDCF8EC483A751A1DB8F9BB49B95A59680438DA11A"
                              }
                          ]
 }
