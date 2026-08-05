@@ -1,27 +1,27 @@
 {
     "schemaVersion":  2,
     "channel":  "beta",
-    "suiteVersion":  "2026.8.4-beta.1",
-    "generatedUtc":  "2026-08-04T00:17:02.2588225+00:00",
+    "suiteVersion":  "2026.8.5-beta.1",
+    "generatedUtc":  "2026-08-05T08:42:48.6644033+00:00",
     "source":  {
                    "repository":  "Inventable/Gauge_Product_Family",
-                   "commit":  "c89d3d8ec92d08db09134c4fb04f5739ed288308",
+                   "commit":  "4cb95858e4d39aad86e994bb109488606f0cd40b",
                    "dirty":  false
                },
     "applications":  [
                          {
                              "platform":  "windows-x64-installer",
-                             "version":  "1.4.0-beta.1",
-                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Gauge-Application_1.4.0-beta.1_win-x64_Setup.exe",
-                             "sha256":  "019B7466EDACC36146FDFF503672D3E23E8A8095BF10B23AA66299D5C7852610",
-                             "releaseNotes":  "Fresh installs enroll in the Engineering beta firmware channel."
+                             "version":  "1.5.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Gauge-Application_1.5.0-beta.1_win-x64_Setup.exe",
+                             "sha256":  "A9353E92CD81FF31EC211294A395B3ADF0A8AA8D5478D9D91CEED42A4105DE65",
+                             "releaseNotes":  "Adds Prepare A/B Test and Download A/B Test workflows for Acoustic Gauges; fresh installs enroll in the Engineering beta firmware channel."
                          },
                          {
                              "platform":  "windows-x64-portable",
-                             "version":  "1.4.0-beta.1",
-                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Gauge-Application_1.4.0-beta.1_win-x64.zip",
-                             "sha256":  "99C814A18F52212DBE93B89072F91436F2644B07CAD7A2A882869D87E961ED24",
-                             "releaseNotes":  "Internal portable bring-up package."
+                             "version":  "1.5.0-beta.1",
+                             "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Gauge-Application_1.5.0-beta.1_win-x64.zip",
+                             "sha256":  "17EA671D8AC89A75FE2B51417F0941301BE87C66AC4A1702E281453B3721ED9D",
+                             "releaseNotes":  "Portable engineering build with Acoustic Gauge A/B preparation, RX/TX file display, and verified ZIP export."
                          }
                      ],
     "firmware":  [
@@ -36,7 +36,7 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
                      },
@@ -51,7 +51,7 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
                      },
@@ -66,7 +66,7 @@
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Memory-Gauge_V3.2_O.hex",
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Memory-Gauge_V3.2_O.hex",
                          "sha256":  "E8DAD2E34DAA82DD78BC6E1CB172DA834D9E6138215EA8089103194CFC47EFE7",
                          "releaseNotes":  "Engineering beta with maintained PIC18 HAL and separated gauge components."
                      },
@@ -75,13 +75,13 @@
                          "supportedPcbs":  [
                                                100198
                                            ],
-                         "version":  "2.2",
+                         "version":  "2.3",
                          "imageType":  "offset-production",
                          "processor":  "PIC18F26K80",
                          "minimumBootloader":  "1.2",
-                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Acoustic-Gauge_V2.2_O.hex",
-                         "sha256":  "181F29231BF4D728C81EB9D7CBD50E77A7425985508C95ACD09F36959158B4DF",
-                         "releaseNotes":  "Engineering Acoustic Raw v2 autonomous recorder with selectable RA5 Low/High receiver control, append-only files, and Record Only or Record-Beacon Cycle modes."
+                         "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Acoustic-Gauge_V2.3_O.hex",
+                         "sha256":  "F97AB1EC1B3E9AB3E090F4C48007E5175E1E6E8493455F921C04F2CA9663EEC7",
+                         "releaseNotes":  "Engineering Acoustic Gauge 2.3 with full-capacity A/B field-test scheduling, three startup pulses, alternating five-minute RX/TX phases, and committed TX event telemetry."
                      }
                  ],
     "additionalAssets":  [
@@ -89,29 +89,29 @@
                                  "audience":  "internal",
                                  "imageType":  "combined-production",
                                  "version":  "3.2",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Memory-Gauge_V3.2_C.hex",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Memory-Gauge_V3.2_C.hex",
                                  "sha256":  "59B54A22A19EB132D14665DA35E227C0BB351B6A272C917399FF598412A3F8B2"
                              },
                              {
                                  "audience":  "engineering",
                                  "kind":  "build-manifest",
-                                 "version":  "2026.8.4-beta.1",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Gauge-Product-Family_2026.8.4-beta.1_build-manifest.json",
-                                 "sha256":  "3E4200BF9261F95E23EDD03C26016750F75FCA8F8C29CB5A16E2F1EF28DEA76D"
+                                 "version":  "2026.8.5-beta.1",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Gauge-Product-Family_2026.8.5-beta.1_build-manifest.json",
+                                 "sha256":  "B0909D160B1C10F76406127D8BEB0E0F07C6DA501846E33DB5350D6DECB2EAD3"
                              },
                              {
                                  "audience":  "internal",
                                  "imageType":  "acoustic-combined-production",
-                                 "version":  "2.2",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Acoustic-Gauge_V2.2_C.hex",
-                                 "sha256":  "E701DECC26E069F77D339C353E9E057C5D9C57781BAB390544882D1130A5AC0E"
+                                 "version":  "2.3",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Acoustic-Gauge_V2.3_C.hex",
+                                 "sha256":  "7F464D7A2F4FBB8D172F49997E324646248F2EB0F6B115C37F560E11072390B3"
                              },
                              {
                                  "audience":  "engineering",
                                  "kind":  "acoustic-build-manifest",
-                                 "version":  "2026.8.4-beta.1",
-                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.4-beta.1/Acoustic-Gauge_2026.8.4-beta.1_build-manifest.json",
-                                 "sha256":  "020F78953B1A9997245C98C89FE08902246398DE0BD6F5DFDB4264C79154DD79"
+                                 "version":  "2026.8.5-beta.1",
+                                 "url":  "https://github.com/Inventable/Gauge_Releases/releases/download/v2026.8.5-beta.1/Acoustic-Gauge_2026.8.5-beta.1_build-manifest.json",
+                                 "sha256":  "8C11071B47628E32972E675E73C8714BF51CB4E4D960A4E607C35DDA5A2DAD8B"
                              }
                          ]
 }
