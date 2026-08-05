@@ -7,12 +7,7 @@
   "properties": {
     "schemaVersion": { "const": 2 },
     "channel": { "enum": ["beta"] },
-    "suiteVersion": {
-      "oneOf": [
-        { "pattern": "^[0-9]{4}\\.[0-9]+\\.[0-9]+-beta$" },
-        { "const": "2026.8.5-beta.2" }
-      ]
-    },
+    "suiteVersion": { "pattern": "^[0-9]{4}\\.[0-9]+\\.[0-9]+-beta$" },
     "generatedUtc": { "type": "string", "format": "date-time" },
     "source": {
       "type": "object",
