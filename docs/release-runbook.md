@@ -4,12 +4,17 @@ The source of every release is one clean commit in
 `Inventable/Gauge_Product_Family`. Run from that checkout:
 
 ```powershell
-.\eng\gauge.ps1 package -Version 2026.8.2-beta.1
+.\eng\gauge.ps1 package -Version 2026.8.6-beta
 ```
 
 The command runs the pinned doctor and test gates, compiles the PIC Offset
 image, creates and semantically verifies Combined, publishes the Windows app,
 builds the installer, and stages assets/catalog/checksums beneath `out/release`.
+
+Release and application versions contain exactly three numeric fields followed
+by `-beta`; numeric suffixes after `beta` are not permitted. Corrections advance
+the patch field by default. Minor and major fields change only on explicit owner
+instruction.
 
 Publication order is fixed:
 

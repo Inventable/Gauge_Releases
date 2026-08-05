@@ -8,4 +8,6 @@
 6. `stable` is disabled until explicitly authorized by the repository owner.
 7. Correcting a beta creates a new prerelease version; published assets are not
    replaced.
-
+8. Beta versions use exactly `major.minor.patch-beta`. Corrections advance the
+   patch field by default; minor and major changes require explicit owner
+   instruction. Numeric suffixes after `beta` are prohibited.
